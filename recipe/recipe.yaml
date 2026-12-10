@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-qdrant
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_qdrant-${{ version }}.tar.gz
-  sha256: 0642cf07ced0a72edc102ea3a2da27bc25f5def332f72a1c479d53d3ed41846a
+  sha256: dd50dad0f2f703cd8aaf27fa42530b52c65b81c3fb41510da98a8106b5ed9c8d
 
 build:
   number: 0
